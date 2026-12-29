@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # erdos-950-lean
 
 Zero-import Lean 4.37.1 formalization of exact identities and bounds for the de Bruijn-Erdos-Turan function in Erdos Problem #950:
